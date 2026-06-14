@@ -29,9 +29,6 @@ AgroCarbon Pulse AI is an agricultural intelligence platform designed specifical
 | OpenWeatherMap API | Real-time weather data |
 | Streamlit Community Cloud | Deployment platform |
 
-## 🚀 Live Demo
-
-[Click here to view the live app](https://your-streamlit-app-link.streamlit.app)
 
 ## 📂 Project Structure
 
